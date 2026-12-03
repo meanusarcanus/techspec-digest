@@ -1,6 +1,6 @@
 ---
 title: "Safe decibel level sound machines for infant crib placement"
-date: 2026-11-18T18:55:37Z
+date: 2026-12-03T09:53:48Z
 draft: false
 description: "In-depth guide on Safe decibel level sound machines for infant crib placement. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "safe-decibel-level-sound-machines-for-infant-crib-placement"
