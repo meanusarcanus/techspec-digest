@@ -1,6 +1,6 @@
 ---
 title: "Best spill-proof insulated tumblers that actually fit standard car cup holders"
-date: 2026-12-04T16:41:27Z
+date: 2026-12-04T19:06:10Z
 draft: false
 description: "In-depth guide on Best spill-proof insulated tumblers that actually fit standard car cup holders. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "best-spill-proof-insulated-tumblers-that-actually-fit-standard-car-cup-holders"
