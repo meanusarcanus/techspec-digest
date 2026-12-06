@@ -1,6 +1,6 @@
 ---
 title: "Best plug and play balcony solar kit with battery storage"
-date: 2026-12-06T16:51:45Z
+date: 2026-12-06T18:48:57Z
 draft: false
 description: "In-depth guide on Best plug and play balcony solar kit with battery storage. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "best-plug-and-play-balcony-solar-kit-with-battery-storage"

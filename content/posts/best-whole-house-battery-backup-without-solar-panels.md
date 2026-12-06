@@ -1,6 +1,6 @@
 ---
 title: "Best whole house battery backup without solar panels"
-date: 2026-12-06T16:51:46Z
+date: 2026-12-06T18:48:57Z
 draft: false
 description: "In-depth guide on Best whole house battery backup without solar panels. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "best-whole-house-battery-backup-without-solar-panels"
