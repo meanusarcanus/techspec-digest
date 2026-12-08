@@ -1,6 +1,6 @@
 ---
 title: "Best low EMF full spectrum infrared sauna for home installation"
-date: 2026-12-08T20:04:28Z
+date: 2026-12-08T22:03:34Z
 draft: false
 description: "In-depth guide on Best low EMF full spectrum infrared sauna for home installation. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "best-low-emf-full-spectrum-infrared-sauna-for-home-installation"
