@@ -1,6 +1,6 @@
 ---
 title: "Shapeoko 5 Pro vs Onefinity CNC rigidity for aluminum milling"
-date: 2026-11-24T20:44:06Z
+date: 2026-12-09T23:08:29Z
 draft: false
 description: "In-depth guide on Shapeoko 5 Pro vs Onefinity CNC rigidity for aluminum milling. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "shapeoko-5-pro-vs-onefinity-cnc-rigidity-for-aluminum-milling"

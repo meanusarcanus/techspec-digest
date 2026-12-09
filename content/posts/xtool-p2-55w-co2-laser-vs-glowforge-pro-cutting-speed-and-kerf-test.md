@@ -1,6 +1,6 @@
 ---
 title: "xTool P2 55W CO2 laser vs Glowforge Pro cutting speed and kerf test"
-date: 2026-11-24T20:44:06Z
+date: 2026-12-09T23:08:29Z
 draft: false
 description: "In-depth guide on xTool P2 55W CO2 laser vs Glowforge Pro cutting speed and kerf test. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "xtool-p2-55w-co2-laser-vs-glowforge-pro-cutting-speed-and-kerf-test"
