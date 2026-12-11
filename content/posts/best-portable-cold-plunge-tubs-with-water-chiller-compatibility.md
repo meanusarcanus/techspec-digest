@@ -1,6 +1,6 @@
 ---
 title: "Best portable cold plunge tubs with water chiller compatibility"
-date: 2026-11-26T18:10:42Z
+date: 2026-12-11T01:11:33Z
 draft: false
 description: "In-depth guide on Best portable cold plunge tubs with water chiller compatibility. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "best-portable-cold-plunge-tubs-with-water-chiller-compatibility"
