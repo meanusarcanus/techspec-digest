@@ -1,6 +1,6 @@
 ---
 title: "Sous vide precision immersion circulator wattage and thermal stability test"
-date: 2026-11-27T17:53:39Z
+date: 2026-12-12T01:14:22Z
 draft: false
 description: "In-depth guide on Sous vide precision immersion circulator wattage and thermal stability test. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "sous-vide-precision-immersion-circulator-wattage-and-thermal-stability-test"
