@@ -1,6 +1,6 @@
 ---
 title: "How to set up automated bedroom lighting routines using an Echo smart clock"
-date: 2026-11-28T16:40:02Z
+date: 2026-12-13T23:32:07Z
 draft: false
 description: "In-depth guide on How to set up automated bedroom lighting routines using an Echo smart clock. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "how-to-set-up-automated-bedroom-lighting-routines-using-an-echo-smart-clock"
