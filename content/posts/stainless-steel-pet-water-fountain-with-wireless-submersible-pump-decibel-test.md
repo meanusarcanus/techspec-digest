@@ -1,6 +1,6 @@
 ---
 title: "Stainless steel pet water fountain with wireless submersible pump decibel test"
-date: 2026-11-29T16:46:35Z
+date: 2026-12-14T02:00:49Z
 draft: false
 description: "In-depth guide on Stainless steel pet water fountain with wireless submersible pump decibel test. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "stainless-steel-pet-water-fountain-with-wireless-submersible-pump-decibel-test"
