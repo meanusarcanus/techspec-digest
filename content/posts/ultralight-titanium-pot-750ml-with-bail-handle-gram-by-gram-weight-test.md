@@ -1,6 +1,6 @@
 ---
 title: "Ultralight titanium pot 750ml with bail handle gram-by-gram weight test"
-date: 2026-11-30T20:53:15Z
+date: 2026-12-15T04:35:30Z
 draft: false
 description: "In-depth guide on Ultralight titanium pot 750ml with bail handle gram-by-gram weight test. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "ultralight-titanium-pot-750ml-with-bail-handle-gram-by-gram-weight-test"
