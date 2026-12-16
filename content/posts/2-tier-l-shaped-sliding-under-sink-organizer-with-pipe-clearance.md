@@ -1,6 +1,6 @@
 ---
 title: "2-tier L-shaped sliding under sink organizer with pipe clearance"
-date: 2026-12-16T18:41:25Z
+date: 2026-12-16T20:01:06Z
 draft: false
 description: "In-depth guide on 2-tier L-shaped sliding under sink organizer with pipe clearance. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "2-tier-l-shaped-sliding-under-sink-organizer-with-pipe-clearance"
