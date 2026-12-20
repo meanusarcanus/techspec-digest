@@ -1,6 +1,6 @@
 ---
 title: "Non-contact voltage detector sensitivity test on Romex 12-2 wiring"
-date: 2026-12-05T16:51:30Z
+date: 2026-12-20T14:07:37Z
 draft: false
 description: "In-depth guide on Non-contact voltage detector sensitivity test on Romex 12-2 wiring. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "non-contact-voltage-detector-sensitivity-test-on-romex-12-2-wiring"
