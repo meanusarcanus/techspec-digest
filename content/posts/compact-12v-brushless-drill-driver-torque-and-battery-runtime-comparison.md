@@ -1,6 +1,6 @@
 ---
 title: "Compact 12V brushless drill driver torque and battery runtime comparison"
-date: 2026-12-20T14:07:37Z
+date: 2026-12-20T15:45:49Z
 draft: false
 description: "In-depth guide on Compact 12V brushless drill driver torque and battery runtime comparison. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "compact-12v-brushless-drill-driver-torque-and-battery-runtime-comparison"
