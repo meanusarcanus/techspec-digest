@@ -1,6 +1,6 @@
 ---
 title: "Cast iron combo cooker vs enameled Dutch oven for sourdough blistered crust"
-date: 2027-01-01T16:25:39Z
+date: 2027-01-01T18:17:03Z
 draft: false
 description: "In-depth guide on Cast iron combo cooker vs enameled Dutch oven for sourdough blistered crust. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "cast-iron-combo-cooker-vs-enameled-dutch-oven-for-sourdough-blistered-crust"
