@@ -1,6 +1,6 @@
 ---
 title: "Fireproof and melt-point testing: Cryptosteel Capsule vs Billfodl titanium plates at 2,000°F"
-date: 2026-12-28T18:40:15Z
+date: 2027-01-02T15:08:55Z
 draft: false
 description: "In-depth guide on Fireproof and melt-point testing: Cryptosteel Capsule vs Billfodl titanium plates at 2,000°F. Learn key specifications, pros and cons, expert setup steps, and top contextual recommendations."
 slug: "fireproof-and-melt-point-testing-cryptosteel-capsule-vs-billfodl-titanium-plates-at-2000f"
